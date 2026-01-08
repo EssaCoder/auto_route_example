@@ -1,0 +1,1 @@
+{"routes":[{"name":null,"pathParams":[],"pageType":{"import":"package:auto_route_example/profile/edit_image_screen.dart","name":"EditImageScreen","isNullable":false,"isRecordType":false},"className":"EditImageScreen","parameters":[],"hasWrappedRoute":false,"hasConstConstructor":true,"deferredLoading":null}],"inputPath":"lib/profile/edit_image_screen.dart","inputHash":0}

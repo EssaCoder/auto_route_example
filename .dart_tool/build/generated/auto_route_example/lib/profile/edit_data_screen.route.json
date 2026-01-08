@@ -1,0 +1,1 @@
+{"routes":[{"name":null,"pathParams":[],"pageType":{"import":"package:auto_route_example/profile/edit_data_screen.dart","name":"EditDataScreen","isNullable":false,"isRecordType":false},"className":"EditDataScreen","parameters":[],"hasWrappedRoute":false,"hasConstConstructor":true,"deferredLoading":null}],"inputPath":"lib/profile/edit_data_screen.dart","inputHash":0}
